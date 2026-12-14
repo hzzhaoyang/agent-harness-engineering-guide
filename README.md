@@ -34,6 +34,7 @@
 - [ ] Agent 产品如何做并发性能测试（整理入库中）
 
 ### 05 · 「手搓 Agent」实战课代码（`docs/05-build-your-own-agent/`）
+- [x] [GitHub 入门：用仓库、分支和 PR 管理 AI 改动](./docs/05-build-your-own-agent/098-github-ai-collaboration.md)
 - [ ] **[连载预告] 从零手搓一个可交付的 Agent Harness（代码 + 架构文档）** — [查看预告说明](./docs/05-build-your-own-agent/README.md)
 
 ---
