@@ -20,7 +20,7 @@
 - [ ] 从 SWE-Agent 到 MCP：Harness 底层设计原理（整理入库中）
 - [ ] Agent 循环设计的 5 个关键问题（整理入库中）
 - [ ] Agent Harness 实战：纠偏与熔断机制（整理入库中）
-- [ ] Agent Harness 长期记忆架构 & Session 隔离与阶梯降级（整理入库中）
+- [x] [Agent 记忆系统的 12 步闭环：会话隔离与上下文降级](./docs/02-harness-core-principles/101-agent-memory.md)
 
 ### 03 · 源码级案例拆解（`docs/03-source-code-teardowns/`）
 - [ ] 拆解 11 个主流 Agent 的 Harness 设计差异（整理入库中）
