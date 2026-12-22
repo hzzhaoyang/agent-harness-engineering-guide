@@ -1,5 +1,7 @@
 # Agent Harness Engineering Guide（向量思维）
 
+**[向量思维 · 视频配套资料全集](https://github.com/hzzhaoyang/vector-thinking)**　按期号和标题查找口播原文、工程资料与高清配图
+
 > **拆透 Agent 底层 Harness 工程设计，帮你把 Agent 从“能跑的 Demo”做成“能交付的系统”。**
 
 本仓库由 **「向量思维」** 持续维护，系统整理我们在 AI Agent 架构选型、Harness 核心机制、主流开源项目源码拆解、生产级交付与评测方面的工程实践笔记与配套代码。
