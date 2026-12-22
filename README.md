@@ -12,6 +12,7 @@
 先建立全局视角：分清 Framework / Runtime / Harness，理清一条请求在 Agent 内部的完整链路。
 - [x] [7 种主流 Agent 开发框架与 Harness 架构选型评测（含控制权光谱与横评总表）](./docs/01-architecture-and-selection/097-agent-frameworks-comparison.md)
 - [x] [AI Agent 的 20 步全流程：Skill 与 MCP 到底在哪一步接入？](./docs/01-architecture-and-selection/085-agent-20-step-workflow.md)
+- [x] [从哲学到决策智能 Agent · 4 层 9 学科全景图](./docs/01-architecture-and-selection/assets/102/decision-intelligence.png)
 
 ### 02 · Harness 核心原理（`docs/02-harness-core-principles/`）
 深入语言模型之外的运行底座：循环、工具、记忆、压缩、权限与扩展。
@@ -55,3 +56,4 @@
 - [第 096 期 · Agent 从能跑到能交付](./transcripts/096.md)
 - [第 097 期 · 7 种 Agent 开发框架评测](./transcripts/097.md)
 - [第 101 期 · Agent 记忆系统全流程](./transcripts/101.md)
+- [第 102 期 · 从哲学到决策智能 Agent](./transcripts/102.md) · [高清全景图](./docs/01-architecture-and-selection/assets/102/decision-intelligence.png)
