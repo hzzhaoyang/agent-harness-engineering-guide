@@ -46,3 +46,12 @@
 * **更多平台**：微信公众号搜索 **「向量思维」**。
 
 > 如果这份工程指南对你有帮助，欢迎点一个 **Star** ⭐ 方便随时查阅与接收后续「手搓 Agent」代码更新。
+
+## 视频口播原文
+
+- [第 070 期 · Harness 的七个部分与最小实现](./transcripts/070.md)
+- [第 077 期 · 12 种 Agent Harness 设计模式](./transcripts/077.md)
+- [第 085 期 · AI Agent 的 20 步全流程](./transcripts/085.md)
+- [第 096 期 · Agent 从能跑到能交付](./transcripts/096.md)
+- [第 097 期 · 7 种 Agent 开发框架评测](./transcripts/097.md)
+- [第 101 期 · Agent 记忆系统全流程](./transcripts/101.md)
